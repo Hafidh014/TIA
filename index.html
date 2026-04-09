@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Frozen Layout ❄️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SALJU -->
+    <div class="snow-container"></div>
+
+    <header>
+        <h1>❄️ Dwi Setiawati ❄️</h1>
+        <p>NIM 20240140029 ✨</p>
+    </header>
+
+    <div class="grid-container">
+
+        <!-- KIRI -->
+        <div class="left">
+            <h2>🖼️ Frozen</h2>
+            <div class="foto">
+                <img src="Foto1.jpg">
+                <img src="Foto2.jpg">
+            </div>
+
+            <h2>🎵 Musik</h2>
+            <audio id="audio">
+                <source src="frozen.mp3">
+            </audio>
+
+            <div class="btn-group">
+                <button onclick="playMusic()">Play</button>
+                <button onclick="pauseMusic()">Pause</button>
+            </div>
+        </div>
+
+        <!-- KANAN -->
+        <div class="right">
+            <h2>🎬 Video Frozen</h2>
+            <video controls>
+                <source src="frozen.mp4">
+            </video>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

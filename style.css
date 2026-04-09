@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    overflow-x: hidden;
+    background: #1b3a5c;
+}
+
+/* ================= AURORA BACKGROUND ================= */
+.aurora {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    background: linear-gradient(
+        120deg,
+        #00c6ff,
+        #0072ff,
+        #00ffcc,
+        #7f00ff,
+        #00c6ff
+    );
+    background-size: 300% 300%;
+    animation: auroraMove 15s ease infinite;
+    filter: blur(80px);
+    opacity: 0.6;
+}
+
+@keyframes auroraMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ================= LAYOUT ================= */
+header {
+    text-align: center;
+    padding: 20px;
+    z-index: 1;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    z-index: 1;
+    position: relative;
+}
+
+.left, .right {
+    background: rgba(125, 217, 240, 0.1);
+    padding: 20px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+}
+
+/* FOTO */
+.foto img {
+    width: 120px;
+    height: 120px;
+    border-radius: 15px;
+    margin: 5px;
+}
+
+/* VIDEO */
+video {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* BUTTON */
+button {
+    margin: 10px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background: #00c6ff;
+    color: white;
+    cursor: pointer;
+}
+
+/* ================= SALJU REAL ================= */
+.snow-container {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100vh;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.snowflake {
+    position: absolute;
+    top: -10px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.8;
+    filter: blur(1px);
+    animation: fall linear infinite;
+}
+
+/* jatuh ke bawah */
+@keyframes fall {
+    0% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(100vh);
+    }
+}
